@@ -1,0 +1,3 @@
+# Die SQLite-Dateien Byte für Byte wie im Archiv - keine Umwandlung der Zeilenenden.
+sqlite3.c -text
+sqlite3.h -text
